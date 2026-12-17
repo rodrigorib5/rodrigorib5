@@ -19,6 +19,6 @@ O código é privado, mas posso apresentar as decisões técnicas em uma convers
 - **Backend:** Java, Spring Boot, PHP, Laravel, Node.js, NestJS
 - **Front-end:** React, Next.js, Angular, TypeScript
 - **Dados:** PostgreSQL, Oracle, MongoDB, Redis, BigQuery
-- **Cloud e DevOps:** GCP, Terraform, Docker, GitHub Actions
+- **Cloud e DevOps:** GCP, AWS (EC2, Lambda, S3, CloudFront, SQS), Terraform, Docker, GitHub Actions
 - **IA:** integração de LLMs, saída estruturada, Claude Code, MCP e agentes
 - **Em estudo:** RAG e busca vetorial com pgvector
